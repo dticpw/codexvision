@@ -1,0 +1,3 @@
+{"timestamp":"2026-07-15T08:00:00.000Z","type":"session_meta","payload":{"session_id":"fixture-session-001","id":"fixture-session-001","timestamp":"2026-07-15T08:00:00.000Z","cwd":"C:\\CodexVisionFixture\\alpha","cli_version":"test"}}
+{"timestamp":"2026-07-15T08:00:01.000Z","type":"response_item","payload":{"type":"message","id":"message-1","role":"assistant","content":[{"type":"output_text","text":"first fixture message"}],"phase":"final_answer"}}
+{"timestamp":"2026-07-15T08:00:02.000Z","type":"response_item","payload":{"type":"custom_tool_call","call_id":"fixture-call-1","name":"fixture_tool","input":"{\"value\":2}","status":"completed"}}

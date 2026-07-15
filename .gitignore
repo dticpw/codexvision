@@ -1,0 +1,20 @@
+# Runtime state and logs
+.codexvision-*-state/
+server-state.json
+registry.json
+server.log
+server.previous.log
+
+# Test artifacts
+tests/tmp/
+*.tmp
+
+# Browser and editor artifacts
+.playwright-mcp/
+*.png
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
